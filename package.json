@@ -1,7 +1,7 @@
 {
   "scripts": {
-    "build": "tailwindcss -i ./src/input.css -o ./assets/tailwind.css",
-    "dev": "tailwindcss -i ./src/input.css -o ./assets/tailwind.css --watch"
+    "build": "node ./node_modules/@tailwindcss/cli/dist/index.mjs -i ./src/input.css -o ./assets/tailwind.css",
+    "dev": "node ./node_modules/@tailwindcss/cli/dist/index.mjs -i ./src/input.css -o ./assets/tailwind.css --watch"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
